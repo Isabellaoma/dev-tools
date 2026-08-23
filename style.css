@@ -1,0 +1,20 @@
+h1{
+    color: red;
+    border-color: crimson;
+}
+dl{
+    width: 70%;
+    color: white;
+    background-color: black;
+}
+dt{
+    color: darkorange;
+}
+dd{
+    color: lightgoldenrodyellow;
+}
+.heading{
+    display: inline;
+    margin-left: 2;
+    
+}
